@@ -1,6 +1,6 @@
 # CROP-RILAB
 
-This repository contains the project modules for CROP-RILAB, organized into one folder per RIL work package. Each team adds its code inside its own folder.
+This repository contains the project modules for the CROP-RILAB "RIL2: Crop Management", organized into one folder per sub-lab. You can find the respective code and relevant info under each sub-lab folder.
 
 ## Repository Structure
 
