@@ -1,21 +1,34 @@
 # CROP-RILAB
 
-This repository contains the main project modules for CROP-RILAB.
-
-To understand or run each part of the project, open the README inside the relevant folder:
-
-- [Dashboard](Dashboard/README.md): React dashboard, MapServer setup, Docker configuration, and data extraction notes.
-- [Crop Classification](CropClassisification/README.md): Crop classification workspace for scripts, notebooks, experiments, and model documentation.
+This repository contains the project modules for CROP-RILAB, organized into one folder per RIL work package. Each team adds its code inside its own folder.
 
 ## Repository Structure
 
 ```text
 CROP-RILAB/
-  Dashboard/
-    README.md
-  CropClassisification/
-    README.md
+  RIL2a/
+    Dashboard/
+      README.md
+    CropClassisification/
+      README.md
+  RIL2b/
+  RIL2c/
 ```
+
+## Modules
+
+### RIL2a
+
+- [Dashboard](RIL2a/Dashboard/README.md): React dashboard, MapServer setup, Docker configuration, and data extraction notes.
+- [Crop Classification](RIL2a/CropClassisification/README.md): Crop classification workspace for scripts, notebooks, experiments, and model documentation.
+
+### RIL2b
+
+- [RIL2b](RIL2b/): Code to be added.
+
+### RIL2c
+
+- [RIL2c](RIL2c/): Code to be added.
 
 ## Getting Started
 
@@ -23,10 +36,10 @@ CROP-RILAB/
 2. Read that folder's `README.md`.
 3. Follow the setup and usage instructions written there.
 
-## Notes
+## Contributing
 
-- The dashboard module is in `Dashboard/`.
-- The crop classification folder is currently named `CropClassisification/` in the repository.
+- Put your code inside the folder of your RIL (`RIL2a/`, `RIL2b/` or `RIL2c/`).
+- Add a `README.md` to each module that explains what it does and how to run it.
 
 ## ScaleAgData Project
 This work has been initiated as part of the ScaleAgData-he project. The project receives funding from the European Union's HORIZON Innovation Actions under grant agreement No. 101086355. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or Research Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.
