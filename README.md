@@ -24,7 +24,7 @@ CROP-RILAB/
 
 ### RIL2b
 
-- [RIL2b](RIL2b/): Code to be added.
+- [RIL2b](RIL2b/): Access info for HORTA's grano.net® interface and model outputs.
 
 ### RIL2c
 
