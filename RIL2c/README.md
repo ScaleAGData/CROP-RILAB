@@ -230,8 +230,6 @@ Their extraction and independent deployment would require reproducing a substant
 
 Consequently, the RIL2c repository serves primarily as a documentation resource for the functionality integrated into eDWIN, describing the scope of the work carried out, the operation of the developed components and their functional architecture.
 
-*[Information regarding the availability and licensing of components developed by PSNC to be provided.]*
-
 ## 10. Contact
 
 **WODR – Wielkopolska Agricultural Advisory Centre in Poznań**
