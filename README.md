@@ -24,11 +24,11 @@ CROP-RILAB/
 
 ### RIL2b
 
-- [RIL2b](RIL2b/): Access info for HORTA's grano.net® interface and model outputs.
+- [RIL2b](RIL2b/): General description and access info for HORTA's grano.net® interface and model outputs.
 
 ### RIL2c
 
-- [RIL2c](RIL2c/): Code to be added.
+- [RIL2c](RIL2c/): General description of the system and its architecture, and how it can be accessed through the eDWIN platform.
 
 ## Getting Started
 
